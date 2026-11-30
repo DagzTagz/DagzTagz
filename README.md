@@ -61,11 +61,18 @@
 
 ### 🍥 public work
 
-**[dagztagz-hypothesis-engine](https://github.com/DagzTagz/dagztagz-hypothesis-engine)** · Python · Apache-2.0 · v0.3.x  
+**[dagztagz-hypothesis-engine](https://github.com/DagzTagz/dagztagz-hypothesis-engine)** · Python · Apache-2.0 · v0.4.0  
 Open-source system for **generating, verifying, and testing scientific hypotheses**. Powered by Grok (xAI) in live mode — not an official xAI product. Dry-run first (`$0`). Local retrieval only; no silent web literature scrape.
 
-**[Dagz-Scaffold](https://github.com/DagzTagz/Dagz-Scaffold)** · Python · MIT · v0.1.0  
+**[Dagz-Scaffold](https://github.com/DagzTagz/Dagz-Scaffold)** · Python · MIT · v0.2.0  
 Grok Build CLI harness / **The Inspector**. A persist is not done because the chat said so. Need `plan.md`, code, `evidence.md`, `critic.md`, and `score.json`. Critic verdicts: `REJECT` / `ACCEPT WITH WAIVERS` / `ACCEPT`. Build-in-public test environment.
+
+**[vesper-bind](https://github.com/DagzTagz/vesper-bind)** · Python · Apache-2.0 · v0.2.0  
+Local receipt that binds a hypothesis file to a Scaffold run. Does not call a model.
+
+**[vesper-runtime](https://github.com/DagzTagz/vesper-runtime)** · Python · Apache-2.0 · v0.2.0  
+Local signed notebook. Notes and keys stay on your machine. No network.
+
 
 ---
 
@@ -99,6 +106,13 @@ A satirical, integrity-first, forkable world: cyberpunk lore, cryptographic prov
 - ☁️ worldbuilding the Uni in public, one inspectable commit at a time  
 
 ---
+
+
+### 🔐 authorized use
+
+The public tools above are for **defensive research**, **authorized testing**, and **education**. Use them only on systems, data, and accounts you are allowed to use. Each tool keeps its open-source license (MIT or Apache License 2.0). These sentences are a statement of intent and do not take away the rights those licenses already grant.
+
+If you need to report a vulnerability or suspected misuse, please use GitHub private vulnerability reporting on the relevant repo (Security, then Advisories, then Report a vulnerability). Do not open a public issue that contains a working proof or a secret.
 
 ### 💌 find me
 
