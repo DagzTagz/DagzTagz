@@ -110,7 +110,7 @@ A satirical, integrity-first, forkable world: cyberpunk lore, cryptographic prov
 
 ### 🔐 authorized use
 
-The public tools above are for **defensive research**, **authorized testing**, and **education**. Use them only on systems, data, and accounts you are allowed to use.
+The public tools above are for **defensive research**, **authorized testing**, and **education**. Use them only on systems, data, and accounts you are allowed to use. Each tool keeps its open-source license (MIT or Apache License 2.0). These sentences are a statement of intent and do not take away the rights those licenses already grant.
 
 If you need to report a vulnerability or suspected misuse, please use GitHub private vulnerability reporting on the relevant repo (Security, then Advisories, then Report a vulnerability). Do not open a public issue that contains a working proof or a secret.
 
