@@ -35,7 +35,7 @@
 <br/>
 
 - public face: **DagzTagz** on GitHub · **@AstrayaNthemoon** on X  
-- house style: disclose early, dry-run first, never pretend a chat is “done”  
+- house style: disclose early, dry-run first . read [DagzTagz ethos](ETHOS.md)
 - current toys: scientific hypotheses + coding-agent ship gates  
 - playground: [dagztrial.w3spaces.com](https://dagztrial.w3spaces.com/index.html)  
 
