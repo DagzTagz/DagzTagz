@@ -28,7 +28,7 @@
 - 🎀 I like privacy & freedom, moto, art, bitcoin, music, and computers  
 - 🧁 building **DagzTagz Universe** — a satirical cyberpunk dark-lore cryptography game and persistent forkable world  
 - 🐱 pair-programmed in an **unofficial collab with Grok by xAI** (community work, **not** an official xAI product)  
-- 💌 shipping inspectable tools: verify the claim, leave a folder a skeptic can audit  
+- 💌 shipping inspectable tools: verify the claim, leave a folder a paranoid anarchist can audit  
 
 <details>
 <summary>✨ little facts</summary>
