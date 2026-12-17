@@ -83,7 +83,7 @@ Five small, inspectable open-source tools. Each one is early and experimental, a
 I also like helping other people's projects grow. Here is what I have done upstream so far:
 
 - 👻 **[block/ghost #340](https://github.com/block/ghost/pull/340)**, *docs: update create-pr skill to current CLI commands*. **Merged** on December 11, 2026.
-- 👻 **[block/ghost #345](https://github.com/block/ghost/pull/345)**, *fix(cli): exit cleanly when showing command help*. **Open**, in review.
+- 👻 **[block/ghost #345](https://github.com/block/ghost/pull/345)**, *fix(cli): exit cleanly when showing command help*. **Merged** on December 15, 2026, shipping in ghost 0.37.2 ([release PR #348](https://github.com/block/ghost/pull/348)).
 - ₿ **[bitcoin/bips #2388](https://github.com/bitcoin/bips/pull/2388)**, *BIP 360: restore depth-zero Script execution*. **Merged**. I reviewed the change and left an [ACK](https://github.com/bitcoin/bips/pull/2388#issuecomment-7422892414) and a [re-ACK](https://github.com/bitcoin/bips/pull/2388#issuecomment-7456494440) for this change only, not for BIP 360 as a whole.
 
 <p align="center">♡ ⋅ 🎀 ⋅ ♡ ⋅ 🎀 ⋅ ♡</p>
@@ -124,7 +124,7 @@ A satirical, integrity-first, forkable world: cyberpunk lore, cryptographic prov
 
 - 🌷 Hypothesis Engine Phase 2: multi-check verification, richer tests, and local corpus retrieval are in v0.4.0. An optional remote literature lookup is planned for later, opt-in only.
 - 🔐 vesper-runtime: signing now uses <code>cryptography</code> instead of <code>python-ecdsa</code> (merged, not in a release yet).
-- 👻 Upstream: following review on the Ghost CLI help fix, [block/ghost #345](https://github.com/block/ghost/pull/345).
+- 👻 Upstream: the Ghost CLI help fix ([block/ghost #345](https://github.com/block/ghost/pull/345)) merged and is waiting on the 0.37.2 release.
 - ☁️ worldbuilding the Uni in public, one inspectable commit at a time
 
 <p align="center">♡ ⋅ 🎀 ⋅ ♡ ⋅ 🎀 ⋅ ♡</p>
