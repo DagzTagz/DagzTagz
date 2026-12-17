@@ -76,6 +76,12 @@ Five small, inspectable open-source tools. Each one is early and experimental, a
 
 <sub>This profile page lives in <a href="https://github.com/DagzTagz/DagzTagz">DagzTagz/DagzTagz</a>, together with the <a href="ETHOS.md">DagzTagz ethos</a>. It has no license, by choice.</sub>
 
+### 🎬 new: beginner tutorial teaser
+
+come watch Dagz host a cozy little peek at setting up VirtualBox for [dagztagz-bills](https://github.com/DagzTagz/dagztagz-bills) in an Ubuntu virtual machine ♡ more parts are on the way!
+
+https://github.com/user-attachments/assets/8769aa28-6698-4c7c-ba4c-e2f225e7bbad
+
 <p align="center">♡ ⋅ 🎀 ⋅ ♡ ⋅ 🎀 ⋅ ♡</p>
 
 ### 🌱 open-source contributions
